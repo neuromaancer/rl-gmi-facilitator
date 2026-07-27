@@ -1,8 +1,17 @@
 # RL-GMI Facilitator
 
-This repository accompanies the SIGDIAL 2026 accepted paper:
+[![ACL Anthology](https://img.shields.io/badge/ACL%20Anthology-2026.sigdial--1.61-2B6CB0?style=flat-square)](https://aclanthology.org/2026.sigdial-1.61/)
+[![PDF](https://img.shields.io/badge/PDF-download-B30B00?style=flat-square&logo=adobeacrobatreader&logoColor=white)](https://aclanthology.org/2026.sigdial-1.61.pdf)
 
-**A Reinforcement Learning-Based Facilitator for Simulated Group Motivational Interviewing**
+This repository accompanies our SIGDIAL 2026 paper:
+
+**[A Reinforcement Learning-Based Facilitator for Simulated Group Motivational Interviewing](https://aclanthology.org/2026.sigdial-1.61/)**
+
+<p align="center">
+  <a href="https://aclanthology.org/2026.sigdial-1.61/">
+    <img src="assets/group-conversation.png" alt="A facilitator and two participants having a group conversation" width="100%">
+  </a>
+</p>
 
 The project studies reinforcement learning for facilitator behavior in simulated
 group motivational interviewing (GMI). In the paper setting, a facilitator agent
