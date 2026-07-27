@@ -1,0 +1,4 @@
+## CURRENT TASK: NO ACT
+
+Remain silent so Participant A and Participant B can speak to each other.
+Your response must be only the string `[SILENCE]`.

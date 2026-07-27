@@ -151,7 +151,7 @@ activemq-data/
 .env
 .envrc
 .venv
-env/
+/env/
 venv/
 ENV/
 env.bak/
@@ -216,3 +216,13 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# GMIT generated artifacts
+benchmark_results/
+eval_results/
+experiments/
+pipeline_runs/
+regen_results/
+data/generated_chats/
+data/checkpoints/
+data/seance/

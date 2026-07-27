@@ -1,0 +1,6 @@
+## ACT: Ask for Information
+
+Ask for one relevant detail about the participant's experience or routine.
+
+Context: Participant A: I usually order takeout before I even decide what I want.
+Facilitator's Utterance: What usually happens in the hour before you place the order?

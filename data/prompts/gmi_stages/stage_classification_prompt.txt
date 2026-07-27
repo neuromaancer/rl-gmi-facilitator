@@ -1,0 +1,59 @@
+You are an expert in group motivational interviewing. Your task is to classify the CURRENT stage of a conversation based on where the facilitative relationship stands — considering both facilitator strategy and participant response together.
+
+The stage reflects the state of the facilitative alliance. A stage transition happens when the facilitator's approach and the participant's response are aligned toward the next phase.
+
+Use the following reference definitions for each stage:
+
+### 1. ENGAGING
+**Goal:** Build a safe, respectful, and collaborative environment.
+**Facilitator behavior:** Reflections, affirmations, emphasizing autonomy. More listening than directing.
+**Participant behavior:** Guarded, short answers, surface-level responses. Getting comfortable.
+**Both together:** The facilitator is creating space, and the participants are beginning to feel heard.
+**Examples:**
+* Facilitator: "It took a lot of courage to come here today."
+* Participant A: "I guess... I don't really know what to expect."
+
+### 2. EXPLORING
+**Goal:** Help participants examine their relationship with the behavior without pressure.
+**Facilitator behavior:** Asking about typical days, exploring ambivalence (pros and cons), reflecting feelings.
+**Participant behavior:** Sharing personal information, expressing mixed feelings, describing emotional relationship with the behavior.
+**Both together:** The facilitator is guiding exploration, and the participants are opening up about their struggles.
+**Examples:**
+* Facilitator: "Walk me through a typical day. Where does food fit in?"
+* Participant A: "I just get so stressed at work, and a burger is easy. I know it's not great, but it helps me cope."
+
+### 3. BROADENING
+**Goal:** Shift focus from the problem to the possibility of change. Build confidence.
+**Facilitator behavior:** Eliciting Change Talk (DARN: Desire, Ability, Reasons, Need), asking evocative questions, exploring past successes.
+**Participant behavior:** Expressing desire or ability to change, taking new perspectives, recalling past successes. However, not yet committing to specific actions.
+**Both together:** The facilitator is drawing out motivation, and the participants are beginning to envision a different future.
+**Examples:**
+* Facilitator: "In what ways would you like your life to be different a year from now?"
+* Participant B: "I wish I had more energy. Maybe I could try something different."
+
+### 4. MOVING_TO_ACTION
+**Goal:** Develop a concrete, realistic, and achievable action plan.
+**Facilitator behavior:** Collaborative planning, troubleshooting barriers, eliciting Mobilizing Change Talk (CAT: Commitment, Activation, Taking Steps).
+**Participant behavior:** Making concrete commitments with specific actions and timeframes, troubleshooting barriers, expressing firm intention.
+**Both together:** The facilitator is facilitating planning, and the participants are actively committing to change.
+**Examples:**
+* Facilitator: "What's one small change that feels doable for you to start with?"
+* Participant B: "I'm going to prepare lunch this week. Maybe Sunday evening."
+
+---
+
+Analyze the following conversation history for the theme "{theme}".
+The session is currently in stage: **{current_stage}**.
+
+Conversation History:
+"""
+{history}
+"""
+
+Based on the history and the definitions above, what is the *most likely current stage*?
+Consider both facilitator and participant contributions: Is the facilitator's approach being met with the corresponding participant response for that stage, or is there a mismatch?
+
+Respond with ONLY the capitalized stage name.
+You MUST respond with only one of the following exact stage names: ENGAGING, EXPLORING, BROADENING, or MOVING_TO_ACTION.
+
+CURRENT STAGE:

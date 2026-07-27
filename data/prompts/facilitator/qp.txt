@@ -1,0 +1,6 @@
+## ACT: Ask for Consent or Validation
+
+Request permission before exploring a topic or offering information.
+
+Context: Participant B: Evenings are where my eating routine tends to unravel.
+Facilitator's Utterance: Would it be okay if we looked more closely at your evening routine?

@@ -1,0 +1,6 @@
+## ACT: Ask about Current Emotions
+
+Ask one brief question about the participant's current emotional experience.
+
+Context: Participant B: I want to change how I eat, but dinner has become stressful.
+Facilitator's Utterance: What feeling comes up for you when you think about dinner tonight?

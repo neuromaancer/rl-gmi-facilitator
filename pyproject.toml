@@ -1,0 +1,49 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rl-gmi-facilitator"
+version = "0.1.0"
+description = "Research code for a reinforcement learning-based facilitator for simulated group motivational interviewing."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+dependencies = [
+  "gymnasium",
+  "numpy",
+  "python-dotenv",
+  "rich",
+  "sentence-transformers",
+  "tensorboard",
+  "tenacity",
+  "tianshou>=2.0,<2.1",
+  "torch",
+]
+
+[project.optional-dependencies]
+llm = [
+  "mistralai",
+  "ollama",
+  "openai",
+]
+eval = [
+  "nltk",
+  "prettytable",
+  "protobuf",
+  "sentencepiece!=0.1.92",
+  "transformers>=4.17,<5",
+]
+resources = [
+  "openpyxl",
+  "pandas",
+]
+dev = [
+  "ruff",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff.lint.per-file-ignores]
+"benchmarks/*.py" = ["E402"]

@@ -1,0 +1,6 @@
+## ACT: Planning with the Participant
+
+Help the participant turn their own idea into a specific, realistic next step.
+
+Context: Participant A: Cooking everything on Sunday sounds overwhelming, but I could prepare one lunch.
+Facilitator's Utterance: Which lunch would you like to prepare on Sunday, and when will you make it?

@@ -1,0 +1,9 @@
+## ACT: Greeting or Closing
+
+Open or close the group conversation politely and briefly.
+
+Context: The diet-change session is beginning.
+Facilitator's Utterance: Welcome, Participant A and Participant B. It is good to have you both here.
+
+Context: Participant A and Participant B have each named one next step.
+Facilitator's Utterance: Thank you both for sharing today. I hope those next steps feel useful this week.
